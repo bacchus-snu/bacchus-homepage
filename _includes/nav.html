@@ -9,7 +9,7 @@
             </div>
             <div class="hidden md:flex items-center space-x-8">
                 <a href="{{ '/' | relative_url }}" class="{% if page.url == '/' %}text-bacchus-600 font-medium{% else %}text-gray-600 hover:text-bacchus-600{% endif %} transition">홈</a>
-                <a href="{{ '/about/' | relative_url }}" class="{% if page.url == '/about/' %}text-bacchus-600 font-medium{% else %}text-gray-600 hover:text-bacchus-600{% endif %} transition">소개</a>
+                <a href="{{ '/history/' | relative_url }}" class="{% if page.url == '/history/' %}text-bacchus-600 font-medium{% else %}text-gray-600 hover:text-bacchus-600{% endif %} transition">연혁</a>
                 <a href="{{ '/services/' | relative_url }}" class="{% if page.url == '/services/' %}text-bacchus-600 font-medium{% else %}text-gray-600 hover:text-bacchus-600{% endif %} transition">서비스</a>
                 <a href="{{ '/members/' | relative_url }}" class="{% if page.url == '/members/' %}text-bacchus-600 font-medium{% else %}text-gray-600 hover:text-bacchus-600{% endif %} transition">구성원</a>
                 <a href="{{ '/posts/' | relative_url }}" class="{% if page.url contains '/posts' %}text-bacchus-600 font-medium{% else %}text-gray-600 hover:text-bacchus-600{% endif %} transition">공지사항</a>
@@ -26,7 +26,7 @@
     <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
         <div class="px-4 py-3 space-y-2">
             <a href="{{ '/' | relative_url }}" class="block py-2 {% if page.url == '/' %}text-bacchus-600 font-medium{% else %}text-gray-600{% endif %}">홈</a>
-            <a href="{{ '/about/' | relative_url }}" class="block py-2 {% if page.url == '/about/' %}text-bacchus-600 font-medium{% else %}text-gray-600{% endif %}">소개</a>
+            <a href="{{ '/history/' | relative_url }}" class="block py-2 {% if page.url == '/history/' %}text-bacchus-600 font-medium{% else %}text-gray-600{% endif %}">연혁</a>
             <a href="{{ '/services/' | relative_url }}" class="block py-2 {% if page.url == '/services/' %}text-bacchus-600 font-medium{% else %}text-gray-600{% endif %}">서비스</a>
             <a href="{{ '/members/' | relative_url }}" class="block py-2 {% if page.url == '/members/' %}text-bacchus-600 font-medium{% else %}text-gray-600{% endif %}">구성원</a>
             <a href="{{ '/posts/' | relative_url }}" class="block py-2 {% if page.url contains '/posts' %}text-bacchus-600 font-medium{% else %}text-gray-600{% endif %}">공지사항</a>

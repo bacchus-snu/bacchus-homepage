@@ -1,5 +1,5 @@
 title: Bacchus
-description: 서울대학교 컴퓨터공학부 관리자 그룹
+description: 서울대학교 컴퓨터공학부 시스템 관리자 그룹
 url: "https://bacchus.snucse.org"
 baseurl: ""
 
@@ -18,3 +18,4 @@ exclude:
   - flake.nix
   - flake.lock
   - README.md
+  - docker-compose.yml

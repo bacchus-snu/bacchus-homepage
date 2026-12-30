@@ -1,0 +1,55 @@
+- name: SNUCSE ID
+  summary: 컴퓨터공학부 통합계정입니다. 다른 서비스에는 이 계정으로 로그인합니다.
+  details:
+    - 학부생·대학원생 그룹은 재학증명서 인증으로 가입합니다.
+    - 그룹마다 쓸 수 있는 서비스는 SNUCSE ID의 그룹 목록에 표시됩니다.
+  links:
+    - label: id.snucse.org
+      url: https://id.snucse.org
+  icon: M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z
+
+- name: SNUCSE Cloud
+  badge: 베타
+  summary: 가상 머신을 제공합니다. GPU 인스턴스도 만들 수 있습니다.
+  details:
+    - "대상: 학부생·대학원생·게스트 그룹"
+    - 새 계정의 쿼터는 0입니다. 쿼터를 신청해 승인받은 뒤 인스턴스를 만듭니다.
+  links:
+    - label: cloud.snucse.org
+      url: https://cloud.snucse.org
+    - label: 사용 안내
+      url: https://docs.cloud.snucse.org/
+  icon: M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z
+
+- name: SNUCSE
+  summary: 컴퓨터공학부 커뮤니티 스누씨입니다.
+  details:
+    - SNUCSE ID로 로그인합니다.
+    - 새 계정은 학부생 또는 대학원생 그룹에 속해야 만들 수 있습니다.
+  links:
+    - label: www.snucse.org
+      url: https://www.snucse.org
+  icon: M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a2 2 0 01-2-2v-1m8-9H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l4-4h4a2 2 0 002-2V6a2 2 0 00-2-2z
+
+- name: 학부 홈페이지
+  summary: 컴퓨터공학부 홈페이지입니다. 서버 운영을 맡고 있습니다.
+  details:
+    - 로그인에는 SNUCSE ID를 씁니다.
+  links:
+    - label: cse.snu.ac.kr
+      url: https://cse.snu.ac.kr
+  icon: M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9
+
+- name: martini 로그인 노드
+  summary: SNUCSE ID 계정으로 SSH 접속하는 Linux 로그인 노드입니다.
+  details:
+    - "대상: 학부생·대학원생·게스트 그룹"
+    - "주소: martini.snucse.org"
+  icon: M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01
+
+- name: PC 개발환경
+  summary: 하드웨어 실습실과 과방의 PC입니다. SNUCSE ID로 로그인합니다.
+  details:
+    - 하드웨어 실습실 (302동 310-2호). 지금은 수리 중입니다.
+    - 과방 (301동 314호)
+  icon: M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z

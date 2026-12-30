@@ -16,7 +16,7 @@ permalink: /services/
             <svg class="w-6 h-6 text-amber-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
             <div class="ml-4">
                 <h3 class="text-lg font-semibold text-amber-800 mb-2">문의</h3>
-                <p class="text-amber-700 mb-3">도움이 필요하면 <strong>contact@bacchus.snucse.org</strong>로 최소한 일주일의 기간을 두고 요청해 주십시오.</p>
+                <p class="text-amber-700 mb-3">도움이 필요하면 <a href="mailto:contact@bacchus.snucse.org" class="font-bold underline hover:text-amber-900">contact@bacchus.snucse.org</a>로 최소한 일주일의 기간을 두고 요청해 주십시오.</p>
                 <p class="text-sm text-amber-600">바쿠스는 근로 장학생 집단이 아니므로 행정실에서 근무하지 않으며 출퇴근을 하지도 않습니다.</p>
             </div>
         </div>
